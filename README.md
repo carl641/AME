@@ -26,6 +26,8 @@ huntsville-universities-metal-3d-printing-talent.html
                                        post: Huntsville universities and the metal AM talent pipeline
 how-to-qualify-metal-lpbf-supplier.html
                                        post: qualifying a metal LPBF supplier for production
+finish-machining-3d-printed-inconel-718.html
+                                       post: which LPBF Inconel 718 features get finish machined
 
 sitemap.xml, robots.txt                for search engines
 assets/css/styles.css                  tokens, layout, motion, landing page components

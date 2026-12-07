@@ -9,6 +9,7 @@ Facility photography and the logo. The part photos live on Uploadcare (below).
 | `warehousefloor-1.jpg` | Home page about teaser, Huntsville page grid |
 | `warehousefloor-2.jpg` | Metal 3D printing service page header |
 | `offices-1.jpg` | Huntsville page grid |
+| `inconel-718-finish-machined-housing.jpg` | Finish machining Inconel 718 post header, blog card and social card |
 
 `sample1.jpg` to `sample8.jpg` are no longer on any page. They stay here so
 they can be put back; `PHOTO-MAP.md` records where each one was.
