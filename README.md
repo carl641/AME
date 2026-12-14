@@ -15,7 +15,7 @@ quote.html                             request a quote: landing page for buyers,
 metal-3d-printing-service.html         service page: what the job includes, specs, choosing a shop
 metal-additive-manufacturing.html      primer: process families, standards, where LPBF fits
 laser-powder-bed-fusion.html           process page: how the machine works, design rules, LPBF vs PM
-inconel-718-3d-printing.html           material page: composition, properties, heat treatment
+inconel-718-3d-printing.html           material page: what 718 is, AM fit, buyer specs
 grcop-42-3d-printing.html              material page: NASA copper alloy, properties, comparisons
 metal-3d-printing-cost.html            pricing guide: cost drivers, ranges, how to cut the number
 fdm-vs-metal-3d-printing.html          guide: FDM explained, when the part has to be metal
